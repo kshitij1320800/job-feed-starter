@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fresher Job Feed</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Fresher Job Feed</h1>
+    <p class="sub">325 posts, cleaned down to roles for 0&ndash;1 years experience.</p>
+  </header>
+
+  <div class="filters">
+    <select id="city" aria-label="Filter by city">
+      <option value="">All cities</option>
+    </select>
+    <input id="q" type="search" placeholder="Search role (e.g. analyst)" aria-label="Search role" />
+  </div>
+
+  <p id="count" class="count"></p>
+
+  <ul id="list" class="list"></ul>
+  <p id="empty" class="empty" hidden>No roles match that filter.</p>
+
+  <script src="app.js"></script>
+</body>
+</html>
